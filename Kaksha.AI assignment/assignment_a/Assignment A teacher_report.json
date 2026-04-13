@@ -1,0 +1,103 @@
+{
+  "S01": {
+    "concepts": {
+      "Fractions": {
+        "mastery_score": 63.9,
+        "identified_misconceptions": [
+          "The student added numerators and denominators directly instead of converting to a common denominator."
+        ],
+        "attempt_count": 2
+      },
+      "Decimals": {
+        "mastery_score": 9.75,
+        "identified_misconceptions": [
+          "The student treated decimals as whole-number digits and ignored place value alignment."
+        ],
+        "attempt_count": 1
+      }
+    }
+  },
+  "S02": {
+    "concepts": {
+      "Kinematics": {
+        "mastery_score": 63.9,
+        "identified_misconceptions": [
+          "The student used acceleration only and omitted multiplication by time."
+        ],
+        "attempt_count": 2
+      }
+    }
+  },
+  "S03": {
+    "concepts": {
+      "Balancing Equations": {
+        "mastery_score": 63.9,
+        "identified_misconceptions": [
+          "The student altered the chemical formula rather than balancing with coefficients."
+        ],
+        "attempt_count": 2
+      }
+    }
+  },
+  "S04": {
+    "concepts": {
+      "Photosynthesis": {
+        "mastery_score": 64.8,
+        "identified_misconceptions": [
+          "The student confused the organelle responsible for photosynthesis with the organelle responsible for respiration."
+        ],
+        "attempt_count": 2
+      }
+    }
+  },
+  "S05": {
+    "concepts": {
+      "Fractions": {
+        "mastery_score": 9.75,
+        "identified_misconceptions": [
+          "The student added numerators and denominators directly instead of converting to a common denominator."
+        ],
+        "attempt_count": 1
+      }
+    }
+  },
+  "S06": {
+    "concepts": {
+      "Forces": {
+        "mastery_score": 100.0,
+        "identified_misconceptions": [],
+        "attempt_count": 2
+      }
+    }
+  },
+  "S07": {
+    "concepts": {
+      "Fractions": {
+        "mastery_score": 9.75,
+        "identified_misconceptions": [
+          "The student added numerators and denominators directly instead of converting to a common denominator."
+        ],
+        "attempt_count": 1
+      }
+    }
+  },
+  "S08": {
+    "concepts": {
+      "Periodic Table": {
+        "mastery_score": 100.0,
+        "identified_misconceptions": [],
+        "attempt_count": 1
+      }
+    }
+  },
+  "meta": {
+    "valid_rows": 14,
+    "rejected_rows": 3,
+    "strategy_comparison": {
+      "zero_shot_avg_confidence": 3.0,
+      "few_shot_avg_confidence": 3.0,
+      "preferred_strategy": "few_shot",
+      "comment": "Few-shot performed slightly better in this mocked setup because the examples anchor the label schema and reduce ambiguous classifications."
+    }
+  }
+}

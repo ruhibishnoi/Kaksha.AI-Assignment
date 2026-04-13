@@ -1,0 +1,49 @@
+[
+  {
+    "row_index": 14,
+    "row": {
+      "student_id": "S09",
+      "subject": "Math",
+      "concept": "Fractions",
+      "question_text": "1/2 + 1/2 = ?",
+      "correct_answer": "1",
+      "student_answer": null,
+      "is_correct": false,
+      "timestamp": "2023-10-27T11:10:00Z"
+    },
+    "issues": [
+      "null_field:student_answer"
+    ]
+  },
+  {
+    "row_index": 15,
+    "row": {
+      "student_id": "S10",
+      "subject": "Physics",
+      "concept": "Kinematics",
+      "question_text": "s = ut + 1/2at^2. u=0, a=2, t=3. Find s.",
+      "correct_answer": "9",
+      "student_answer": "6",
+      "is_correct": false,
+      "timestamp": "not-a-real-timestamp"
+    },
+    "issues": [
+      "bad_timestamp"
+    ]
+  },
+  {
+    "row_index": 16,
+    "row": {
+      "student_id": "S11",
+      "subject": "Math",
+      "concept": "Decimals",
+      "question_text": "0.7 - 0.2 = ?",
+      "correct_answer": "0.5",
+      "student_answer": "0.5",
+      "is_correct": true
+    },
+    "issues": [
+      "missing_field:timestamp"
+    ]
+  }
+]
